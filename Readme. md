@@ -1,0 +1,13 @@
+Backend (Render)
+
+Gunicorn
+
+PostgreSQL (Supabase)
+
+Live APIs tested
+
+Frontend (Vercel)
+
+Connected to live backend
+
+CRUD verified from UI
